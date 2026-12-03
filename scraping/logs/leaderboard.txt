@@ -4294,3 +4294,4 @@ Leaderboard data was successfully scrapped 30/11/2026 05:52:02.
 Leaderboard data was successfully scrapped 30/11/2026 18:09:41.
 Leaderboard data was successfully scrapped 01/12/2026 13:55:48.
 Leaderboard data was successfully scrapped 02/12/2026 14:48:39.
+Leaderboard data was successfully scrapped 03/12/2026 19:14:58.
